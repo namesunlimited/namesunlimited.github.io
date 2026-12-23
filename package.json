@@ -5,8 +5,8 @@
   "description": "Names Unlimited: static site (GitHub Pages). No runtime dependencies; audit tooling is Python.",
   "scripts": {
     "start": "python3 -m http.server 8000",
-    "check:js": "node --check js/app.js && node --check js/names-data.js",
-    "audit": "bash audit/run_all.sh"
+    "check:js": "for f in js/*.js; do node --check \"$f\" || exit 1; done",
+    "audit": "python3 tools/check_site.py"
   },
   "license": "UNLICENSED"
 }

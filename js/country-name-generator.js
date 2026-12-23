@@ -210,16 +210,11 @@
       const text = results.join("\n");
       if (!text) return;
       try {
-        await navigator.clipboard.writeText(text);
+        await window.NU.copyText(text);
         copyButton.textContent = "Copied!";
       } catch (error) {
-        const area = document.createElement("textarea");
-        area.value = text;
-        document.body.appendChild(area);
-        area.select();
-        document.execCommand("copy");
-        area.remove();
-        copyButton.textContent = "Copied!";
+        window.NU.copyError();
+        return;
       }
       setTimeout(() => { copyButton.textContent = "Copy All"; }, 1400);
     });

@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="UTF-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://namesunlimited.github.io/</loc>
@@ -17,6 +17,7 @@
   <url>
     <loc>https://namesunlimited.github.io/baby-name-generator/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/band-name-generator/</loc>
@@ -40,10 +41,12 @@
   <url>
     <loc>https://namesunlimited.github.io/city-name-generator/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/contact/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/dutch-name-generator/</loc>
@@ -62,6 +65,7 @@
   <url>
     <loc>https://namesunlimited.github.io/fantasy-name-generator/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/french-name-generator/</loc>
@@ -80,6 +84,7 @@
   <url>
     <loc>https://namesunlimited.github.io/guides/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/guides/baby-naming-trends/</loc>
@@ -104,6 +109,7 @@
   <url>
     <loc>https://namesunlimited.github.io/instagram-username-generator/</loc>
     <priority>0.8</priority>
+    <lastmod>2026-12-23</lastmod>
   </url>
   <url>
     <loc>https://namesunlimited.github.io/japanese-name-generator/</loc>
@@ -159,5 +165,21 @@
   <url>
     <loc>https://namesunlimited.github.io/terms/</loc>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://namesunlimited.github.io/guides/baby-name-shortlist/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://namesunlimited.github.io/guides/fantasy-world-naming/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://namesunlimited.github.io/guides/fictional-city-names/</loc>
+    <lastmod>2026-12-23</lastmod>
+  </url>
+  <url>
+    <loc>https://namesunlimited.github.io/guides/instagram-username-ideas/</loc>
+    <lastmod>2026-12-23</lastmod>
   </url>
 </urlset>

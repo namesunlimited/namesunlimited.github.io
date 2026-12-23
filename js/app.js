@@ -139,7 +139,7 @@
       copyBtn.addEventListener("click", async () => {
         if (!state.results.length) return;
         try {
-          await navigator.clipboard.writeText(state.results.join("\n"));
+          await window.NU.copyText(state.results.join("\n"));
           const old = copyBtn.textContent;
           copyBtn.textContent = "Copied ✓";
           setTimeout(() => (copyBtn.textContent = old), 1400);
@@ -154,7 +154,8 @@
       downloadBtn.addEventListener("click", () => {
         if (!state.results.length) return;
         const header = mode === "username" ? "username" : "name";
-        const csv = [header, ...state.results].join("\n");
+        const csvCell = value => '"' + (/^[\s]*[=+\-@\t\r]/.test(value) ? "'" + value : value).replace(/"/g, '""') + '"';
+        const csv = "\uFEFF" + [header, ...state.results.map(csvCell)].join("\r\n");
         const blob = new Blob([csv], { type: "text/csv;charset=utf-8;" });
         const url = URL.createObjectURL(blob);
         const a = document.createElement("a");
